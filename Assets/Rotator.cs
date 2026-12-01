@@ -2,8 +2,9 @@ using UnityEngine;
 
 public class Rotator : MonoBehaviour
 {
-    void update()
+    public float spinSpeed = 50f;
+    void Update()
     {
-        transform.Rotate(new Vector3(15, 30, 45) * Time.deltaTime);
+        transform.Rotate(0f, spinSpeed * Time.deltaTime, 0f);
     }
 }
